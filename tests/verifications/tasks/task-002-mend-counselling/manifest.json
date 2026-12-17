@@ -31,16 +31,16 @@
     "title": "Mend Counselling complete site from PRD",
     "summary": "Design stock counselling clinic site with therapist matching, service and fee guide, a booking form with saved confirmation, and client resources.",
     "status": "verified",
-    "revision": 1,
+    "revision": 2,
     "created_at": "2026-12-17T07:43:11.420347Z",
-    "sealed_at": "2026-12-17T07:43:11.420347Z"
+    "sealed_at": "2026-12-17T11:44:26.755819Z"
   },
   "project": {
     "name": "Mend Counselling",
     "path": "w0040-mend-counselling",
     "branch": "devv",
-    "commit": "e41d837ccee8286e5e0ecb72fee7d3f33ad6e418",
-    "task_file": "tasks/002-implement-bespoke-service-site.md"
+    "commit": "d604014880600a6d3218b5830e0a1479ae9b4c63",
+    "task_file": "tasks/003-professional-design-audit.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d8890014d9f9e9dda3c92e66ed87bbecd5f94df9e29b055fee34f97634c080ce",
-      "bytes": 315393
+      "sha256": "3646e70e433cdbf75f9393688c31f8247802aa5989414cd8ee907926913b40d6",
+      "bytes": 302453
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bb50da3f7b6664f9f20d1052cc3aaf8fc5f7870d6467d9e0593aa91178ce79da",
-      "bytes": 240314
+      "sha256": "338f0d7dc48a2e25a6601886a78d7de86cf2384c37cc78d9a0721321e8fcdbb7",
+      "bytes": 237567
     },
     {
       "id": "therapists-desktop",
       "file": "03-therapists-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-therapists-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-therapists-desktop.jpg",
       "state": "desktop",
       "page": "/pages/therapists.html",
       "feature": "therapists",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "55a7270e4c3b35b3830f1ef395f3b3090d761920be2e435c9426ae130785170e",
-      "bytes": 245022
+      "sha256": "034809a8723a2feb1311c3d26fdaf39f6632de23ea1698a578c9f4802dc6bfe2",
+      "bytes": 240510
     },
     {
       "id": "therapists-matched",
       "file": "04-therapists-matched.jpg",
-      "relativePath": "screenshots/run-001/04-therapists-matched.jpg",
+      "relativePath": "screenshots/run-002/04-therapists-matched.jpg",
       "state": "relationships in person",
       "page": "/pages/therapists.html",
       "feature": "therapist match",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5092b219e704c9cc61a02fd3ac43a4ceab8744e6ee68d0e06a74d8935cb7fab4",
-      "bytes": 247765
+      "sha256": "a2e134a2a92df407fe06a832095d1bb9fab03a60f286f2291626e9ff863ffddf",
+      "bytes": 240238
     },
     {
       "id": "services-desktop",
       "file": "05-services-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-services-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "sessions and fees",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5b22fdf57b626870de7d5c9d6617d10239f21e9ab77e5f128500d388733bdcf5",
-      "bytes": 256779
+      "sha256": "59b8428baccaf0eee65187082878b01d9f738aea66a9b9ef2684ba7218cf319e",
+      "bytes": 257740
     },
     {
       "id": "services-faq",
       "file": "06-services-faq.jpg",
-      "relativePath": "screenshots/run-001/06-services-faq.jpg",
+      "relativePath": "screenshots/run-002/06-services-faq.jpg",
       "state": "faq open",
       "page": "/pages/services.html",
       "feature": "faq accordion",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8fb4a78a651ab5a2bf3e47a9652268ceabe407f45ac2ba43200a3f56da20e3b7",
-      "bytes": 266313
+      "sha256": "8ec3514c8311eb7e8584d981ce70e4e2ae7c8dc797489a268675e634d2857180",
+      "bytes": 265689
     },
     {
       "id": "book-desktop",
       "file": "07-book-desktop.jpg",
-      "relativePath": "screenshots/run-001/07-book-desktop.jpg",
+      "relativePath": "screenshots/run-002/07-book-desktop.jpg",
       "state": "desktop",
       "page": "/pages/book.html",
       "feature": "booking form",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "967e5a52c392189d571238dd7012f79f9c7e5924275b8cc66f16784b6c2ba3db",
-      "bytes": 118031
+      "sha256": "ce9b3195445e4b3ddb8d7c60e3f0825c66d96641a161c3b2533ccf1b0ca8ab1c",
+      "bytes": 111803
     },
     {
       "id": "book-configured",
       "file": "08-book-configured.jpg",
-      "relativePath": "screenshots/run-001/08-book-configured.jpg",
+      "relativePath": "screenshots/run-002/08-book-configured.jpg",
       "state": "booking configured",
       "page": "/pages/book.html",
       "feature": "booking summary",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f13738f8b0e719ce86d98eb05deb0c1afa6943d49c74c1edc55e547421c9ec1c",
-      "bytes": 116994
+      "sha256": "5231a036d35fd745a8ddcc1410f6d819db591f44bd9d9c16d68f8f91371664fd",
+      "bytes": 111278
     },
     {
       "id": "book-confirmed",
       "file": "09-book-confirmed.jpg",
-      "relativePath": "screenshots/run-001/09-book-confirmed.jpg",
+      "relativePath": "screenshots/run-002/09-book-confirmed.jpg",
       "state": "request received",
       "page": "/pages/book.html",
       "feature": "booking confirmation",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f1721c4fa8cbaf832050958aedbc7c75b45dd0db56258c919a116183bff779e7",
-      "bytes": 143248
+      "sha256": "2ecf1b505fa08e5b574062da00f97a65f8344a4bfd98a03ffa7b2ea2ff88d331",
+      "bytes": 138212
     },
     {
       "id": "resources-desktop",
       "file": "10-resources-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-resources-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-resources-desktop.jpg",
       "state": "desktop",
       "page": "/pages/resources.html",
       "feature": "resources index",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "49b3d224db61876883f55aca1f7cef77d1fc71df46fe2f5e62ac6fad111d4cf5",
-      "bytes": 129773
+      "sha256": "165086a4e904ddc491ae582a139a25150a0e3acb780751e08d2b1ce73fedd786",
+      "bytes": 123671
     },
     {
       "id": "article-desktop",
       "file": "11-article-desktop.jpg",
-      "relativePath": "screenshots/run-001/11-article-desktop.jpg",
+      "relativePath": "screenshots/run-002/11-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/resources/small-resets-for-a-working-day.html",
       "feature": "resource article",
@@ -294,13 +294,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "113464ed6a662e3860601605e856156129f2e8c3e1e55dde2cb352a57126ea5b",
-      "bytes": 135194
+      "sha256": "542027bcea5f9e8b152239532245423b981c877b6a1ee9e94b218a06bb56272e",
+      "bytes": 129396
     },
     {
       "id": "therapists-mobile",
       "file": "12-therapists-mobile.jpg",
-      "relativePath": "screenshots/run-001/12-therapists-mobile.jpg",
+      "relativePath": "screenshots/run-002/12-therapists-mobile.jpg",
       "state": "mobile",
       "page": "/pages/therapists.html",
       "feature": "therapists mobile",
@@ -314,20 +314,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8273edaef881fd4801cf8648d93d587e0d19d7534471343c4b9369ca4c2f6e06",
-      "bytes": 186755
+      "sha256": "d1c937706ed97f4485dfe21cf6e878c4ec9d85869bc187ec9e2b201dee4bc229",
+      "bytes": 193511
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T07:43:11.420347Z",
-    "markdownSha256": "03a1960a983c4ea0becef128c977e85e4bc1a85237c3ea1d0aae70d7674d72f8",
-    "pdfSha256": "e3d20084c940cf2ef9dc03c15c823948e81512901e8b893cedfa0142598de45a",
-    "seal": "4bd6fd383dde81db273068c98c932ebaf81edb595dad7113658433f52d5555db"
+    "runAt": "2026-12-17T11:44:26.755819Z",
+    "markdownSha256": "8eddb00084177acc375949ea1efc5c2cd943de31156c75a0e9d9aedfdff80964",
+    "pdfSha256": "7178bd34054c690bf0414c2e49550f7bb5a05cf0cf42c69bd12cd9f70c748f47",
+    "seal": "fa5593d7e17e3fedd93d1d82663ec0cea90b68a298fc3814fa974174c4337dfc"
   },
   "summary": {
     "total": 12,
@@ -346,11 +346,19 @@
       "runId": "run-001",
       "date": "2026-12-17T07:43:11.420347Z",
       "summary": "Initial sealed verification package with 12 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-17T11:44:26.755819Z",
+      "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 12 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "4bd6fd383dde81db273068c98c932ebaf81edb595dad7113658433f52d5555db",
+    "digest": "fa5593d7e17e3fedd93d1d82663ec0cea90b68a298fc3814fa974174c4337dfc",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
