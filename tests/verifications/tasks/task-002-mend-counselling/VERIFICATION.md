@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-17T11:44:26.755819Z
+- Revision: 3
+- Generated: 2026-12-17T12:11:45.667059Z
 - Project: Mend Counselling
 - Target: http://127.0.0.1:4349/
-- Git commit: `d604014880600a6d3218b5830e0a1479ae9b4c63`
+- Git commit: `bd41956da0171723c304ccad97c4cfaa33351ce0`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -61,24 +61,24 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| therapists-desktop | `/pages/therapists.html` | therapists | yes | passed | 100/100 | PASS | PASS | [therapists-desktop](screenshots/run-002/03-therapists-desktop.jpg) |
-| therapists-matched | `/pages/therapists.html` | therapist match | yes | passed | 100/100 | PASS | PASS | [therapists-matched](screenshots/run-002/04-therapists-matched.jpg) |
-| services-desktop | `/pages/services.html` | sessions and fees | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-002/05-services-desktop.jpg) |
-| services-faq | `/pages/services.html` | faq accordion | yes | passed | 100/100 | PASS | PASS | [services-faq](screenshots/run-002/06-services-faq.jpg) |
-| book-desktop | `/pages/book.html` | booking form | yes | passed | 100/100 | PASS | PASS | [book-desktop](screenshots/run-002/07-book-desktop.jpg) |
-| book-configured | `/pages/book.html` | booking summary | yes | passed | 100/100 | PASS | PASS | [book-configured](screenshots/run-002/08-book-configured.jpg) |
-| book-confirmed | `/pages/book.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [book-confirmed](screenshots/run-002/09-book-confirmed.jpg) |
-| resources-desktop | `/pages/resources.html` | resources index | yes | passed | 100/100 | PASS | PASS | [resources-desktop](screenshots/run-002/10-resources-desktop.jpg) |
-| article-desktop | `/pages/resources/small-resets-for-a-working-day.html` | resource article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/11-article-desktop.jpg) |
-| therapists-mobile | `/pages/therapists.html` | therapists mobile | yes | passed | 100/100 | PASS | PASS | [therapists-mobile](screenshots/run-002/12-therapists-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| therapists-desktop | `/pages/therapists.html` | therapists | yes | passed | 100/100 | PASS | PASS | [therapists-desktop](screenshots/run-003/03-therapists-desktop.jpg) |
+| therapists-matched | `/pages/therapists.html` | therapist match | yes | passed | 100/100 | PASS | PASS | [therapists-matched](screenshots/run-003/04-therapists-matched.jpg) |
+| services-desktop | `/pages/services.html` | sessions and fees | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-003/05-services-desktop.jpg) |
+| services-faq | `/pages/services.html` | faq accordion | yes | passed | 100/100 | PASS | PASS | [services-faq](screenshots/run-003/06-services-faq.jpg) |
+| book-desktop | `/pages/book.html` | booking form | yes | passed | 100/100 | PASS | PASS | [book-desktop](screenshots/run-003/07-book-desktop.jpg) |
+| book-configured | `/pages/book.html` | booking summary | yes | passed | 100/100 | PASS | PASS | [book-configured](screenshots/run-003/08-book-configured.jpg) |
+| book-confirmed | `/pages/book.html` | booking confirmation | yes | passed | 100/100 | PASS | PASS | [book-confirmed](screenshots/run-003/09-book-confirmed.jpg) |
+| resources-desktop | `/pages/resources.html` | resources index | yes | passed | 100/100 | PASS | PASS | [resources-desktop](screenshots/run-003/10-resources-desktop.jpg) |
+| article-desktop | `/pages/resources/small-resets-for-a-working-day.html` | resource article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-003/11-article-desktop.jpg) |
+| therapists-mobile | `/pages/therapists.html` | therapists mobile | yes | passed | 100/100 | PASS | PASS | [therapists-mobile](screenshots/run-003/12-therapists-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -90,13 +90,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -108,13 +108,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### therapists-desktop
 
-![therapists-desktop](screenshots/run-002/03-therapists-desktop.jpg)
+![therapists-desktop](screenshots/run-003/03-therapists-desktop.jpg)
 
 - Page: `/pages/therapists.html`
 - Feature: therapists
@@ -126,13 +126,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-therapists-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-therapists-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### therapists-matched
 
-![therapists-matched](screenshots/run-002/04-therapists-matched.jpg)
+![therapists-matched](screenshots/run-003/04-therapists-matched.jpg)
 
 - Page: `/pages/therapists.html`
 - Feature: therapist match
@@ -144,13 +144,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-therapists-matched.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-therapists-matched.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### services-desktop
 
-![services-desktop](screenshots/run-002/05-services-desktop.jpg)
+![services-desktop](screenshots/run-003/05-services-desktop.jpg)
 
 - Page: `/pages/services.html`
 - Feature: sessions and fees
@@ -162,13 +162,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-services-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-services-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### services-faq
 
-![services-faq](screenshots/run-002/06-services-faq.jpg)
+![services-faq](screenshots/run-003/06-services-faq.jpg)
 
 - Page: `/pages/services.html`
 - Feature: faq accordion
@@ -180,13 +180,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-services-faq.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-services-faq.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### book-desktop
 
-![book-desktop](screenshots/run-002/07-book-desktop.jpg)
+![book-desktop](screenshots/run-003/07-book-desktop.jpg)
 
 - Page: `/pages/book.html`
 - Feature: booking form
@@ -198,13 +198,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-book-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-book-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### book-configured
 
-![book-configured](screenshots/run-002/08-book-configured.jpg)
+![book-configured](screenshots/run-003/08-book-configured.jpg)
 
 - Page: `/pages/book.html`
 - Feature: booking summary
@@ -216,13 +216,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-book-configured.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-book-configured.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### book-confirmed
 
-![book-confirmed](screenshots/run-002/09-book-confirmed.jpg)
+![book-confirmed](screenshots/run-003/09-book-confirmed.jpg)
 
 - Page: `/pages/book.html`
 - Feature: booking confirmation
@@ -234,13 +234,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-book-confirmed.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-book-confirmed.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### resources-desktop
 
-![resources-desktop](screenshots/run-002/10-resources-desktop.jpg)
+![resources-desktop](screenshots/run-003/10-resources-desktop.jpg)
 
 - Page: `/pages/resources.html`
 - Feature: resources index
@@ -252,13 +252,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-resources-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-resources-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-002/11-article-desktop.jpg)
+![article-desktop](screenshots/run-003/11-article-desktop.jpg)
 
 - Page: `/pages/resources/small-resets-for-a-working-day.html`
 - Feature: resource article
@@ -270,13 +270,13 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-article-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-article-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### therapists-mobile
 
-![therapists-mobile](screenshots/run-002/12-therapists-mobile.jpg)
+![therapists-mobile](screenshots/run-003/12-therapists-mobile.jpg)
 
 - Page: `/pages/therapists.html`
 - Feature: therapists mobile
@@ -288,8 +288,8 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/12-therapists-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/12-therapists-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 
@@ -298,7 +298,8 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 - Revision 1 passed the initial implementation audit at 100/100.
 - Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
 - The audit findings and revised art direction are documented in `docs/design-audit.md`.
-- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
+- Revision 3 aligns the header, footer, full-bleed bands, and all section content containers to one shared horizontal content grid at desktop and mobile widths, verified across home and inner pages at 1440px and 390px.
+- Automated Playwright and axe checks pass with zero violations; all revision 3 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -314,7 +315,8 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 ## Existing Evidence Audit
 
 - Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
-- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
@@ -322,6 +324,7 @@ Complete Counselling clinic with therapist matching, service and fee guide, book
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 12 | 2026-12-17T07:43:11.420347Z |
 | 2 | verified | 100/100 | run-002 | 12 | 2026-12-17T11:44:26.755819Z |
+| 3 | verified | 100/100 | run-003 | 12 | 2026-12-17T12:11:45.667059Z |
 
 ## Verification Seal
 

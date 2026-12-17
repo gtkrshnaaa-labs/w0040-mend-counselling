@@ -2,37 +2,37 @@
 
 - Status: **VERIFIED**
 - Minimum score: **100/100**
-- Generated: 2026-12-17T11:44:28.483142Z
+- Generated: 2026-12-17T12:11:47.351913Z
 - Project: Mend Counselling
 - Verified packages: 1
 - Open gaps: 0
 
 ## Executive Result
 
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 12 reviewed screenshots and zero accessibility violations. Revision 2 seals the initial bespoke site evidence for Mend Counselling.
+Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 12 reviewed screenshots and zero accessibility violations. Revision 3 seals the initial bespoke site evidence for Mend Counselling.
 
 ## Verified Packages
 
 | Scope | Package | Revision | Status | Score | Screenshots |
 | :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-mend-counselling` | 2 | VERIFIED | 100/100 | 12 |
+| task | `tasks/task-002-mend-counselling` | 3 | VERIFIED | 100/100 | 12 |
 
 ## Verified Pages and Features
 
 | State | Page | Feature | Score | Evidence |
 | :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-002/02-home-mobile.jpg) |
-| therapists-desktop | `/pages/therapists.html` | therapists | 100/100 | [evidence](screenshots/run-002/03-therapists-desktop.jpg) |
-| therapists-matched | `/pages/therapists.html` | therapist match | 100/100 | [evidence](screenshots/run-002/04-therapists-matched.jpg) |
-| services-desktop | `/pages/services.html` | sessions and fees | 100/100 | [evidence](screenshots/run-002/05-services-desktop.jpg) |
-| services-faq | `/pages/services.html` | faq accordion | 100/100 | [evidence](screenshots/run-002/06-services-faq.jpg) |
-| book-desktop | `/pages/book.html` | booking form | 100/100 | [evidence](screenshots/run-002/07-book-desktop.jpg) |
-| book-configured | `/pages/book.html` | booking summary | 100/100 | [evidence](screenshots/run-002/08-book-configured.jpg) |
-| book-confirmed | `/pages/book.html` | booking confirmation | 100/100 | [evidence](screenshots/run-002/09-book-confirmed.jpg) |
-| resources-desktop | `/pages/resources.html` | resources index | 100/100 | [evidence](screenshots/run-002/10-resources-desktop.jpg) |
-| article-desktop | `/pages/resources/small-resets-for-a-working-day.html` | resource article | 100/100 | [evidence](screenshots/run-002/11-article-desktop.jpg) |
-| therapists-mobile | `/pages/therapists.html` | therapists mobile | 100/100 | [evidence](screenshots/run-002/12-therapists-mobile.jpg) |
+| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-003/02-home-mobile.jpg) |
+| therapists-desktop | `/pages/therapists.html` | therapists | 100/100 | [evidence](screenshots/run-003/03-therapists-desktop.jpg) |
+| therapists-matched | `/pages/therapists.html` | therapist match | 100/100 | [evidence](screenshots/run-003/04-therapists-matched.jpg) |
+| services-desktop | `/pages/services.html` | sessions and fees | 100/100 | [evidence](screenshots/run-003/05-services-desktop.jpg) |
+| services-faq | `/pages/services.html` | faq accordion | 100/100 | [evidence](screenshots/run-003/06-services-faq.jpg) |
+| book-desktop | `/pages/book.html` | booking form | 100/100 | [evidence](screenshots/run-003/07-book-desktop.jpg) |
+| book-configured | `/pages/book.html` | booking summary | 100/100 | [evidence](screenshots/run-003/08-book-configured.jpg) |
+| book-confirmed | `/pages/book.html` | booking confirmation | 100/100 | [evidence](screenshots/run-003/09-book-confirmed.jpg) |
+| resources-desktop | `/pages/resources.html` | resources index | 100/100 | [evidence](screenshots/run-003/10-resources-desktop.jpg) |
+| article-desktop | `/pages/resources/small-resets-for-a-working-day.html` | resource article | 100/100 | [evidence](screenshots/run-003/11-article-desktop.jpg) |
+| therapists-mobile | `/pages/therapists.html` | therapists mobile | 100/100 | [evidence](screenshots/run-003/12-therapists-mobile.jpg) |
 
 ## Global Evidence Gallery
 
@@ -40,7 +40,7 @@ Every required page, feature, and interactive state in `docs/prd.md` is sealed a
 
 ![home-desktop](screenshots/w0040-mend-counselling/01-home-desktop.jpg)
 
-- Scope: `tasks/task-002-mend-counselling` (revision 2)
+- Scope: `tasks/task-002-mend-counselling` (revision 3)
 - Page: `/`
 - Goal achieved: YES
 - Matches intent: YES
@@ -51,7 +51,7 @@ Every required page, feature, and interactive state in `docs/prd.md` is sealed a
 
 ![home-mobile](screenshots/w0040-mend-counselling/02-home-mobile.jpg)
 
-- Scope: `tasks/task-002-mend-counselling` (revision 2)
+- Scope: `tasks/task-002-mend-counselling` (revision 3)
 - Page: `/`
 - Goal achieved: YES
 - Matches intent: YES
@@ -62,7 +62,7 @@ Every required page, feature, and interactive state in `docs/prd.md` is sealed a
 
 ![therapists-desktop](screenshots/w0040-mend-counselling/03-therapists-desktop.jpg)
 
-- Scope: `tasks/task-002-mend-counselling` (revision 2)
+- Scope: `tasks/task-002-mend-counselling` (revision 3)
 - Page: `/pages/therapists.html`
 - Goal achieved: YES
 - Matches intent: YES

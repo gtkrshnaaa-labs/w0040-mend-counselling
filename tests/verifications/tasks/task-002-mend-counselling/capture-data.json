@@ -1,7 +1,7 @@
 {
   "repo": "w0040-mend-counselling",
-  "runId": "run-002",
-  "capturedAt": "2026-12-17T11:44:26.734Z",
+  "runId": "run-003",
+  "capturedAt": "2026-12-17T12:11:45.647Z",
   "routes": [
     "/",
     "/pages/therapists.html",
@@ -14,7 +14,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -32,7 +32,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -50,7 +50,7 @@
     {
       "id": "therapists-desktop",
       "file": "03-therapists-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-therapists-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-therapists-desktop.jpg",
       "state": "desktop",
       "page": "/pages/therapists.html",
       "feature": "therapists",
@@ -68,7 +68,7 @@
     {
       "id": "therapists-matched",
       "file": "04-therapists-matched.jpg",
-      "relativePath": "screenshots/run-002/04-therapists-matched.jpg",
+      "relativePath": "screenshots/run-003/04-therapists-matched.jpg",
       "state": "relationships in person",
       "page": "/pages/therapists.html",
       "feature": "therapist match",
@@ -86,7 +86,7 @@
     {
       "id": "services-desktop",
       "file": "05-services-desktop.jpg",
-      "relativePath": "screenshots/run-002/05-services-desktop.jpg",
+      "relativePath": "screenshots/run-003/05-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "sessions and fees",
@@ -104,7 +104,7 @@
     {
       "id": "services-faq",
       "file": "06-services-faq.jpg",
-      "relativePath": "screenshots/run-002/06-services-faq.jpg",
+      "relativePath": "screenshots/run-003/06-services-faq.jpg",
       "state": "faq open",
       "page": "/pages/services.html",
       "feature": "faq accordion",
@@ -122,7 +122,7 @@
     {
       "id": "book-desktop",
       "file": "07-book-desktop.jpg",
-      "relativePath": "screenshots/run-002/07-book-desktop.jpg",
+      "relativePath": "screenshots/run-003/07-book-desktop.jpg",
       "state": "desktop",
       "page": "/pages/book.html",
       "feature": "booking form",
@@ -140,7 +140,7 @@
     {
       "id": "book-configured",
       "file": "08-book-configured.jpg",
-      "relativePath": "screenshots/run-002/08-book-configured.jpg",
+      "relativePath": "screenshots/run-003/08-book-configured.jpg",
       "state": "booking configured",
       "page": "/pages/book.html",
       "feature": "booking summary",
@@ -158,7 +158,7 @@
     {
       "id": "book-confirmed",
       "file": "09-book-confirmed.jpg",
-      "relativePath": "screenshots/run-002/09-book-confirmed.jpg",
+      "relativePath": "screenshots/run-003/09-book-confirmed.jpg",
       "state": "request received",
       "page": "/pages/book.html",
       "feature": "booking confirmation",
@@ -176,7 +176,7 @@
     {
       "id": "resources-desktop",
       "file": "10-resources-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-resources-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-resources-desktop.jpg",
       "state": "desktop",
       "page": "/pages/resources.html",
       "feature": "resources index",
@@ -194,7 +194,7 @@
     {
       "id": "article-desktop",
       "file": "11-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/11-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/11-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/resources/small-resets-for-a-working-day.html",
       "feature": "resource article",
@@ -212,7 +212,7 @@
     {
       "id": "therapists-mobile",
       "file": "12-therapists-mobile.jpg",
-      "relativePath": "screenshots/run-002/12-therapists-mobile.jpg",
+      "relativePath": "screenshots/run-003/12-therapists-mobile.jpg",
       "state": "mobile",
       "page": "/pages/therapists.html",
       "feature": "therapists mobile",

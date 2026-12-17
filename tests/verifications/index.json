@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Mend Counselling",
-  "updated_at": "2026-12-17T11:44:28.483142Z",
+  "updated_at": "2026-12-17T12:11:47.351913Z",
   "packages": [
     {
       "id": "task-002-mend-counselling",
       "path": "tasks/task-002-mend-counselling",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "fa5593d7e17e3fedd93d1d82663ec0cea90b68a298fc3814fa974174c4337dfc"
+      "seal": "74c5e05c444cba34ac85bdfd556810f66f6adf79140caeb988f48e4fa0a49d51"
     }
   ]
 }
