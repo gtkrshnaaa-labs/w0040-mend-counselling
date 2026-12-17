@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T07:43:12.506931Z",
+  "project": "Mend Counselling",
+  "packages": [
+    {
+      "id": "task-002-mend-counselling",
+      "path": "tasks/task-002-mend-counselling",
+      "revision": 1,
+      "score": 100,
+      "evidence": "12/12",
+      "seal": "4bd6fd383dde81db273068c98c932ebaf81edb595dad7113658433f52d5555db"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 12,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "d1d8a965c0d3344ca6bd177dbc6157a566c2769b6a9f11d0576dc66c847fffad"
+}
