@@ -318,3 +318,182 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--clay-ink)}
   .article-prose blockquote{font-size:1.25rem;padding:16px 18px}
   .footer-meta{flex-direction:column}
 }
+
+/* Credibility pass: calm modern clinic system */
+:root{--mist:#f6f3ee;--paper:#fffdf9;--ink:#26312c;--muted:#5a655f;--moss:#385246;--moss-deep:#2c4338;--sage:#7f9484;--sage-soft:#e7ede8;--clay:#b8836c;--clay-soft:#f2e6df;--clay-ink:#8a543f;--line:rgba(44,56,50,.14);--line-soft:rgba(44,56,50,.08);--display:'Cormorant Garamond',Georgia,serif;--sans:'Figtree',Arial,sans-serif}
+body{background:var(--mist);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--clay-ink)}
+.md-label{font-family:var(--sans);font-size:.63rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--clay-ink);margin-bottom:12px}
+.md-label--light{color:#f1dcd1}
+.lede{max-width:590px;font-size:1.04rem;line-height:1.74;color:var(--muted)}
+.btn{min-height:46px;padding:0 22px;border-radius:8px;border:1px solid transparent;font-family:var(--sans);font-size:.82rem;font-weight:600;text-align:center;transition:background .15s ease,color .15s ease}
+.btn:hover{transform:none}
+.btn--moss{background:var(--moss);color:var(--mist);border-color:var(--moss)}
+.btn--moss:hover{background:var(--moss-deep)}
+.btn--outline{background:transparent;color:var(--moss);border-color:var(--line)}
+.btn--outline:hover{background:var(--paper)}
+.btn--cream{background:var(--paper);color:var(--moss);border-color:var(--paper)}
+.btn--cream:hover{background:#f2eee6}
+.btn--slim{min-height:38px;padding:0 16px;font-size:.76rem}
+.text-link{font-size:.78rem;font-weight:600;color:var(--moss);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.text-link:hover{color:var(--clay-ink)}
+.site-header{min-height:72px;padding:0 32px;background:rgba(255,253,249,.94);backdrop-filter:blur(12px);color:var(--ink);border-bottom:1px solid var(--line);gap:24px}
+.brand{gap:11px}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:var(--moss);color:var(--mist);font-family:var(--sans);font-size:.66rem;font-weight:600;letter-spacing:.02em}
+.brand-name{font-family:var(--display);font-size:1.28rem;font-weight:600;line-height:1;letter-spacing:-.005em}
+.brand-sub{font-family:var(--sans);font-size:.49rem;font-weight:500;letter-spacing:.13em;margin-top:3px;color:var(--muted)}
+.site-nav{gap:28px}
+.nav-link{padding:6px 0;border-radius:0;font-size:.8rem;font-weight:500;color:#4e5a54}
+.nav-link:hover{background:none;color:var(--ink)}
+.nav-link.is-active{background:none;color:var(--moss-deep);font-weight:600;box-shadow:inset 0 -1.5px 0 var(--moss)}
+.header-action{min-height:40px;padding:0 18px;border-radius:8px;background:var(--moss);color:var(--mist);font-size:.78rem;font-weight:600}
+.header-action:hover{background:var(--moss-deep)}
+.md-hero{max-width:1240px;padding:84px 32px 80px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:64px;overflow:visible}
+.blob,.float-pill{display:none}
+.md-hero__copy h1{font-size:clamp(2.9rem,5.4vw,4.6rem);line-height:1.04;letter-spacing:-.015em;margin-top:6px}
+.md-hero__copy .lede{margin-top:22px;max-width:500px}
+.hero-actions{gap:12px;margin-top:32px}
+.hero-note{margin-top:18px;font-size:.78rem;color:var(--muted)}
+.md-hero__figure{min-height:460px;display:grid;place-items:center}
+.organic-frame{width:min(88%,440px);border-radius:22px;padding:16px;background:linear-gradient(155deg,#e9efe9,#f7f3ec);border:1px solid var(--line);box-shadow:0 34px 60px -44px rgba(44,56,50,.32);overflow:hidden}
+.organic-frame img{width:100%;aspect-ratio:1.05;object-fit:contain;padding:6%}
+.md-assure{background:var(--paper);border-block:1px solid var(--line)}
+.md-assure div{padding:22px 24px;border-right:1px solid var(--line-soft)}
+.md-assure strong{display:block;font-family:var(--display);font-size:1.55rem;font-weight:500;line-height:1.05;color:var(--moss)}
+.md-assure span{display:block;margin-top:5px;font-size:.72rem;font-weight:400;color:var(--muted)}
+.md-helps,.md-path,.md-therapists-preview,.md-resources-preview,.sessions-section,.md-faq,.profiles,.resources-list,.match-section,.book-layout,.book-result{max-width:1240px;padding:80px 32px 72px}
+.md-head{gap:20px;margin-bottom:32px}
+.md-head h2{font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.12;max-width:640px}
+.md-head--center{gap:8px}
+.md-head--center p:last-child{max-width:580px;color:var(--muted);font-size:.96rem;line-height:1.7}
+.help-grid{gap:22px}
+.help-card{border-radius:16px;padding:26px;min-height:auto;border:1px solid var(--line);box-shadow:0 22px 42px -38px rgba(44,56,50,.22)}
+.help-card:nth-child(3n+1){background:#eef2ee}
+.help-card:nth-child(3n+2){background:#f5ede8}
+.help-card:nth-child(3n){background:var(--paper)}
+.help-card h3{font-size:1.42rem;margin-bottom:8px;font-weight:500;line-height:1.15}
+.help-card p{font-size:.87rem;line-height:1.68;color:#44514a}
+.md-path{padding-top:12px}
+.path-grid{gap:22px;border-top:1px solid var(--line);padding-top:32px}
+.path-grid li{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 24px 46px -40px rgba(44,56,50,.26)}
+.path-grid span{width:36px;height:36px;background:var(--moss);color:var(--mist);font-family:var(--sans);font-size:.66rem;font-weight:600;margin-bottom:14px}
+.path-grid h3{font-size:1.35rem;margin-bottom:7px;font-weight:500;line-height:1.15}
+.path-grid p{font-size:.86rem;line-height:1.68;color:var(--muted)}
+.therapist-strip{gap:22px}
+.therapist-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 24px 46px -40px rgba(44,56,50,.24)}
+.therapist-monogram{width:56px;height:56px;border-radius:12px;background:var(--sage-soft);color:var(--moss);font-family:var(--sans);font-size:.76rem;font-weight:600;margin-bottom:16px}
+.therapist-card:nth-child(2) .therapist-monogram{background:var(--clay-soft);color:var(--clay-ink)}
+.therapist-card h3{font-family:var(--display);font-size:1.42rem;font-weight:500;line-height:1.15;letter-spacing:0;margin:2px 0 7px}
+.therapist-focus{font-family:var(--sans);font-size:.82rem;font-weight:500;color:var(--ink)}
+.therapist-format{font-size:.79rem;color:var(--muted);margin-top:3px}
+.md-quote{background:var(--moss);padding:88px max(32px,calc((100vw - 980px) / 2));text-align:center}
+.md-quote blockquote{font-family:var(--display);font-size:clamp(1.8rem,3.4vw,2.7rem);font-style:italic;font-weight:400;line-height:1.22;letter-spacing:-.005em}
+.md-quote .md-label{margin:22px 0 0}
+.resource-teasers{gap:24px}
+.resource-teaser{grid-template-columns:170px 1fr;gap:20px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 24px 46px -40px rgba(44,56,50,.24)}
+.resource-teaser__media{border-radius:10px;background:linear-gradient(155deg,#eef1ec,#f8f6f0);padding:8%}
+.resource-teaser h3{font-family:var(--display);font-size:1.34rem;font-weight:500;line-height:1.18;letter-spacing:0;margin-bottom:6px}
+.resource-teaser p:last-child{font-size:.84rem;line-height:1.64;color:var(--muted)}
+.md-cta{background:var(--moss);padding:72px max(32px,calc((100vw - 1176px) / 2));gap:36px}
+.md-cta h2{font-family:var(--display);font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:500;line-height:1.12;color:var(--mist);margin-bottom:8px}
+.md-cta p:last-child{font-size:.93rem;line-height:1.72;color:#d8e3db}
+.page-head{padding:80px 32px 42px;border-bottom:1px solid var(--line)}
+.page-head h1{font-size:clamp(2.7rem,5vw,4.2rem);line-height:1.06;letter-spacing:-.01em}
+.page-head > p:last-child{max-width:640px;margin-top:20px;font-size:1.02rem;line-height:1.72;color:var(--muted)}
+.match-section{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;padding-top:36px;padding-bottom:28px}
+.match-panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 26px 48px -42px rgba(44,56,50,.26)}
+.match-panel h2{font-size:1.75rem;font-weight:500;line-height:1.1;margin-bottom:16px}
+.match-group{margin-bottom:18px}
+.match-group legend{font-family:var(--sans);font-size:.61rem;font-weight:600;letter-spacing:.1em;color:var(--muted);margin-bottom:9px}
+.match-options{gap:8px}
+.match-option span{min-height:38px;padding:6px 14px;border:1px solid var(--line);background:var(--mist);font-size:.8rem;font-weight:500}
+.match-option input:checked + span{background:var(--moss);border-color:var(--moss);color:var(--mist)}
+.match-result{top:96px;background:var(--moss);border-radius:18px;padding:28px;gap:12px;box-shadow:0 34px 60px -46px rgba(44,56,50,.5)}
+.match-result h2{font-family:var(--display);font-size:1.9rem;font-weight:500;line-height:1.1;color:var(--mist)}
+.match-result p{font-size:.87rem;line-height:1.68;color:#e0eae2}
+.match-result .match-other{font-size:.79rem;color:#cfe0d4}
+.match-result .match-note{font-size:.71rem;color:#c9dbd0;margin-top:2px}
+.profiles{padding-top:20px;padding-bottom:64px}
+.profile-list{border-top:1px solid var(--line)}
+.therapist-profile{grid-template-columns:170px 1fr;gap:36px;padding:32px 0;border-bottom:1px solid var(--line-soft)}
+.therapist-profile.is-match{background:linear-gradient(90deg,#eef3ef,#fbf8f2 72%);border-radius:16px;padding:32px 24px;border-bottom-color:transparent}
+.therapist-profile__id{gap:12px}
+.profile-monogram{width:96px;height:96px;border-radius:16px;background:var(--sage-soft);color:var(--moss);font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em}
+.therapist-profile:nth-child(2n) .profile-monogram{background:var(--clay-soft);color:var(--clay-ink)}
+.match-badge{border-radius:999px;font-family:var(--sans);font-size:.56rem;font-weight:600;letter-spacing:.09em;padding:5px 10px}
+.therapist-profile__body h2{font-family:var(--display);font-size:clamp(1.9rem,3.2vw,2.4rem);font-weight:500;line-height:1.1;margin-bottom:6px}
+.therapist-facts{font-family:var(--sans);font-size:.8rem;line-height:1.68;color:var(--muted);padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.therapist-profile__body > p:not(.md-label):not(.therapist-facts){font-size:.94rem;line-height:1.8;color:#3d4a43;max-width:700px}
+.tag-row{gap:7px;margin:14px 0 16px}
+.tag-row li{font-family:var(--sans);font-size:.69rem;font-weight:500;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--paper)}
+.sessions-section{padding-top:36px;padding-bottom:28px}
+.session-grid{grid-template-columns:1fr 1fr;gap:24px}
+.session-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px;gap:16px;box-shadow:0 26px 48px -42px rgba(44,56,50,.25)}
+.session-card__head h2{font-family:var(--display);font-size:1.9rem;font-weight:500;line-height:1.12;margin-bottom:5px}
+.session-price{font-family:var(--display);font-size:2rem;font-weight:500;color:var(--moss);line-height:1;letter-spacing:-.005em}
+.session-price span{font-family:var(--sans);font-size:.75rem;font-weight:400;color:var(--muted)}
+.session-card__body > p{font-size:.88rem;line-height:1.74;color:#3d4a43}
+.session-includes{margin:16px 0 18px;padding-top:14px;border-top:1px solid var(--line-soft);gap:7px}
+.session-includes li{font-size:.84rem;line-height:1.55;color:var(--muted)}
+.session-includes li::before{background:var(--sage)}
+.fees-band{background:var(--moss);padding:72px max(32px,calc((100vw - 1176px) / 2));grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:56px}
+.fees-band h2{font-family:var(--display);font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:500;line-height:1.12;color:var(--mist);margin-bottom:12px}
+.fees-band p:last-child{font-size:.92rem;line-height:1.74;color:#d8e3db;max-width:540px}
+.fee-facts{background:rgba(255,253,249,.06);border:1px solid rgba(255,253,249,.18);border-radius:14px;padding:10px 22px}
+.fee-facts div{padding:11px 0;border-bottom:1px solid rgba(255,253,249,.12);font-size:.86rem}
+.fee-facts dt{color:#e2ece4}
+.md-faq{padding-top:56px;padding-bottom:24px}
+.faq-question{padding:20px 4px;font-family:var(--display);font-size:clamp(1.2rem,2.1vw,1.45rem);font-weight:500}
+.faq-icon::before,.faq-icon::after{height:1px}
+.faq-answer{padding:0 44px 22px 4px}
+.faq-answer p{font-size:.93rem;line-height:1.78;color:var(--muted)}
+.book-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:30px;padding-top:36px;padding-bottom:28px}
+.book-form{gap:16px}
+.book-block{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px}
+.book-block legend{gap:10px;font-family:var(--display);font-size:1.2rem;font-weight:500;margin-bottom:14px}
+.book-block legend > span:first-child{font-family:var(--sans);font-size:.6rem;font-weight:600;letter-spacing:.1em;color:var(--clay-ink)}
+.book-field label{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.09em;color:var(--muted)}
+.book-field input,.book-field textarea,.select-wrap select{min-height:46px;border:1px solid var(--line);border-radius:8px;background:var(--mist);padding:10px 13px;font-size:.86rem}
+.select-wrap select{padding-right:38px}
+.format-pill span{min-height:42px;padding:0 20px;border:1px solid var(--line);background:var(--mist);font-size:.82rem;font-weight:500}
+.format-pill input:checked + span,.time-pill input:checked + span{background:var(--moss);border-color:var(--moss);color:var(--mist)}
+.time-group legend{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.09em;color:var(--muted)}
+.time-pill span{min-height:42px;border:1px solid var(--line);background:var(--mist);font-size:.8rem;font-weight:500}
+.form-row{gap:14px}
+.book-summary{top:96px;background:var(--moss);border-radius:18px;padding:28px;gap:12px;box-shadow:0 34px 60px -46px rgba(44,56,50,.5)}
+.book-summary h2{font-family:var(--display);font-size:1.9rem;font-weight:500;line-height:1.1;color:var(--mist)}
+.sum-session{font-size:.81rem;color:#cfe0d4;padding-bottom:10px;border-bottom:1px solid rgba(255,253,249,.16)}
+.sum-list div{padding:10px 0;border-bottom:1px solid rgba(255,253,249,.12);font-size:.84rem}
+.sum-list dt{color:#cfe0d4}
+.book-result{padding:0 32px 72px}
+.book-result__inner{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--clay);border-radius:16px;padding:28px}
+.book-result h2{font-family:var(--display);font-size:clamp(1.8rem,3vw,2.3rem);font-weight:500;line-height:1.14;margin-bottom:10px}
+.resources-list{gap:22px;padding-top:36px;padding-bottom:80px}
+.resource-row{grid-template-columns:220px 1fr;gap:28px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 24px 46px -40px rgba(44,56,50,.24)}
+.resource-row__media{border-radius:12px;background:linear-gradient(155deg,#eef1ec,#f8f6f0);padding:8%}
+.resource-row__media img{aspect-ratio:1.08}
+.resource-row__body h2{font-family:var(--display);font-size:clamp(1.7rem,2.9vw,2.25rem);font-weight:500;line-height:1.14;margin-bottom:9px}
+.resource-row__body p:not(.md-label){font-size:.9rem;line-height:1.68;color:var(--muted);margin-bottom:10px}
+.resource-article{padding:48px 32px 80px}
+.article-head h1{font-size:clamp(2.4rem,4.4vw,3.6rem);font-weight:500;line-height:1.1;margin-bottom:16px}
+.article-head .lede{margin-inline:auto}
+.article-figure{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--paper)}
+.article-figure img{border-radius:10px;background:linear-gradient(155deg,#eef1ec,#f8f6f0);padding:6%;max-height:430px}
+.article-body{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:48px;margin-top:36px}
+.article-prose p{font-size:1.02rem;line-height:1.88;color:#34423b}
+.article-prose blockquote{margin:26px 0;padding:20px 24px;background:var(--sage-soft);border-radius:12px;font-family:var(--display);font-size:1.42rem;font-style:italic;font-weight:500;line-height:1.38;color:var(--moss-deep)}
+.article-aside{top:96px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.article-aside img{border-radius:10px;background:linear-gradient(155deg,#eef1ec,#f8f6f0);padding:8%;margin:6px 0 14px}
+.article-aside h2{font-family:var(--display);font-size:1.4rem;font-weight:500;margin-bottom:6px}
+.site-footer{background:#2f463b;padding:64px max(32px,calc((100vw - 1176px) / 2)) 26px;border-top:1px solid rgba(255,253,249,.1)}
+.footer-wordmark{font-family:var(--display);font-size:clamp(2.2rem,4.2vw,3.4rem);font-weight:500;line-height:1;letter-spacing:-.005em}
+.footer-note{max-width:450px;margin-top:14px;color:#c4d6ca;font-size:.89rem;line-height:1.7}
+.footer-nav{gap:8px 22px}
+.footer-nav a{font-family:var(--sans);font-size:.76rem;font-weight:500;color:var(--mist)}
+.footer-nav a:hover{color:#f1dcd1}
+.footer-meta{margin-top:38px;padding-top:16px;border-top:1px solid rgba(255,253,249,.12);font-family:var(--sans);font-size:.68rem;color:#a2b8ab}
+.footer-meta a{color:#f1dcd1}
+@media(max-width:1040px){.md-hero,.match-section,.fees-band,.book-layout{grid-template-columns:1fr;gap:44px}.md-hero__figure{min-height:380px}.organic-frame{width:min(82%,380px)}.help-grid,.path-grid,.therapist-strip{grid-template-columns:1fr 1fr}.therapist-profile{grid-template-columns:140px 1fr;gap:24px}.match-result,.book-summary{position:static}.resource-teasers,.session-grid{grid-template-columns:1fr}.article-body{grid-template-columns:1fr}.article-aside{position:static}}
+@media(max-width:860px){.site-header{min-height:64px;padding:12px 18px;gap:12px}.site-nav{background:rgba(255,253,249,.98);border-bottom:1px solid var(--line);padding:10px 18px 14px}.nav-link{border-bottom:1px solid var(--line-soft);border-radius:0}.nav-link.is-active{background:none;color:var(--moss-deep);box-shadow:none}.brand-sub{font-size:.44rem}.header-action{min-height:36px;padding:0 12px;font-size:.72rem}}
+@media(max-width:700px){.md-hero,.md-helps,.md-path,.md-therapists-preview,.md-resources-preview,.page-head,.sessions-section,.md-faq,.profiles,.resources-list,.match-section,.book-layout,.book-result,.resource-article{padding-left:20px;padding-right:20px}.md-hero{padding-top:48px;padding-bottom:54px;gap:40px}.md-hero__copy h1{font-size:2.55rem;line-height:1.1}.md-hero__figure{min-height:320px}.organic-frame{padding:12px}.md-assure{grid-template-columns:1fr 1fr;padding:0 20px}.md-assure div{padding:16px 12px}.md-helps,.md-path,.md-therapists-preview,.md-resources-preview,.sessions-section,.profiles,.resources-list,.match-section,.book-layout{padding-top:56px;padding-bottom:56px}.help-grid,.path-grid,.therapist-strip,.resource-teasers,.session-grid{grid-template-columns:1fr}.md-quote,.md-cta,.fees-band{padding:56px 20px}.md-head h2{font-size:1.9rem}.page-head{padding-top:52px;padding-bottom:28px}.page-head h1{font-size:2.4rem}.match-panel,.match-result{padding:20px 16px}.therapist-profile{grid-template-columns:1fr;gap:16px;padding:24px 0}.therapist-profile.is-match{padding:24px 14px}.profile-monogram{width:80px;height:80px;font-size:.74rem}.session-card,.book-block,.book-summary{padding:20px 16px}.form-row{grid-template-columns:1fr}.time-row{grid-template-columns:1fr 1fr}.resource-teaser{grid-template-columns:1fr}.resource-teaser__media{max-width:210px}.resource-row{grid-template-columns:1fr;padding:14px}.resource-row__media{max-width:230px}.article-prose blockquote{font-size:1.18rem;padding:16px 18px}.footer-meta{flex-direction:column}}

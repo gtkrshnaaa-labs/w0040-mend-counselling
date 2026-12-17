@@ -5,7 +5,7 @@
 - Concept: Counselling clinic with therapist matching, service and fee guide, booking form, and resources
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Soft organic calm with oatmeal paper, moss green, sage and clay shapes, Cormorant Garamond serif headlines, and rounded pill controls
+- Design direction: Calm modern clinic with warm oatmeal, white, moss green, soft clay, Cormorant Garamond, and Figtree
 
 ## 1. Product Summary
 Mend Counselling is a design stock therapy clinic site. It presents four therapists with an interactive matching quiz, four session types with fees and an FAQ, a booking form with live summary and saved confirmation, and three client resources.
@@ -24,7 +24,7 @@ Mend Counselling is a design stock therapy clinic site. It presents four therapi
 Adults and young people considering counselling for anxiety, burnout, relationships, grief, or a life transition, plus anyone booking on behalf of a family member.
 
 ## 5. Brand and Visual Direction
-A quiet, spacious clinic site: Cormorant Garamond headlines with italic emphasis, rounded organic cards, soft radial sage and clay blobs, pill buttons, generous whitespace, and a moss quote band. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A quietly professional clinic system with soft-radius photography frames, hairline panels, gentle ambient shadows, 8px controls, and restrained serif headlines. Calm editorial spacing replaces the blob shapes, floating pills, and oversized rounded cards. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |

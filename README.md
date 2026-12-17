@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Soft organic calm with oatmeal paper, moss green, sage and clay shapes, Cormorant Garamond serif headlines, and rounded pill controls. A quiet, spacious clinic site: Cormorant Garamond headlines with italic emphasis, rounded organic cards, soft radial sage and clay blobs, pill buttons, generous whitespace, and a moss quote band. All visual styling lives in a single bespoke `src/styles/site.css`.
+Calm modern clinic with warm oatmeal, white, moss green, soft clay, Cormorant Garamond, and Figtree. A quietly professional clinic system with soft-radius photography frames, hairline panels, gentle ambient shadows, 8px controls, and restrained serif headlines. Calm editorial spacing replaces the blob shapes, floating pills, and oversized rounded cards.
 
 ## Features
 
