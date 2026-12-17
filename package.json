@@ -1,0 +1,18 @@
+{
+  "name": "w0040-mend-counselling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design stock counselling clinic site with therapist matching, service and fee guide, a booking form with saved confirmation, and client resources.",
+  "scripts": {
+    "serve": "python3 -m http.server 4349 --bind 127.0.0.1",
+    "render:visuals": "node scripts/tools/render-visuals.js && python3 scripts/tools/optimize-visuals.py",
+    "test": "playwright test --config tests/playwright.config.js",
+    "test:headed": "playwright test --config tests/playwright.config.js --headed"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "three": "0.187.0"
+  },
+  "author": "gtkrshnaaa"
+}
